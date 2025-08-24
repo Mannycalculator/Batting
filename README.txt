@@ -1,0 +1,1 @@
+Shows current batter in an MLB Game

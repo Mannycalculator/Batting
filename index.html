@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MLB – Now Batting</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="left"><strong>Now Batting</strong></div>
+      <div class="controls">
+        <button id="prev" aria-label="Previous game">◀ Prev</button>
+        <select id="gamesSelect" aria-label="Active MLB games"></select>
+        <button id="next" aria-label="Next game">Next ▶</button>
+        <button id="refresh" aria-label="Refresh">Refresh</button>
+      </div>
+    </header>
+
+    <main class="stage" role="main" aria-live="polite">
+      <section class="card">
+        <div id="content" class="empty">Looking for active MLB games…</div>
+      </section>
+    </main>
+
+    <footer class="bottombar">
+      <div class="ticker" id="ticker"></div>
+      <div class="credits">Data from MLB Stats API (client-side fetch).</div>
+    </footer>
+  </div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
