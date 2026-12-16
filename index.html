@@ -4,31 +4,34 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MLB – Now Batting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <div class="left"><strong>Now Batting</strong></div>
-      <div class="controls">
-        <button id="prev" aria-label="Previous game">◀ Prev</button>
-        <select id="gamesSelect" aria-label="Active MLB games"></select>
-        <button id="next" aria-label="Next game">Next ▶</button>
-        <button id="refresh" aria-label="Refresh">Refresh</button>
-      </div>
-    </header>
+  <header class="topbar">
+    <div class="left"><strong>Now Batting</strong></div>
+    <div class="controls">
+      <button id="prev" aria-label="Previous game">◀ Prev</button>
+      <select id="gamesSelect" aria-label="Active MLB games"></select>
+      <button id="next" aria-label="Next game">Next ▶</button>
+      <label class="toggle" title="Match a TV broadcast that runs behind live">
+        <span>Delay</span>
+        <select id="delaySel" aria-label="Delay the information by"></select>
+      </label>
+      <button id="refresh" aria-label="Refresh">Refresh</button>
+    </div>
+  </header>
 
-    <main class="stage" role="main" aria-live="polite">
-      <section class="card">
-        <div id="content" class="empty">Looking for active MLB games…</div>
-      </section>
-    </main>
+  <main class="stage" id="content" role="main" aria-live="polite">
+    <div class="empty">Looking for active MLB games…</div>
+  </main>
 
-    <footer class="bottombar">
-      <div class="ticker" id="ticker"></div>
-      <div class="credits">Data from MLB Stats API (client-side fetch).</div>
-    </footer>
-  </div>
+  <footer class="bottombar">
+    <div class="ticker" id="ticker"></div>
+    <div class="credits">Data from MLB Stats API (client-side fetch).</div>
+  </footer>
   <script src="js/app.js" defer></script>
 </body>
 </html>
